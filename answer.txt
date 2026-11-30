@@ -1,0 +1,69 @@
+
+CSE233 - Operating Systems
+Assignment 2:
+
+1. Exercise 1: Using fork()
+
+The fork() system call is used to create a new process called the Child Process from the existing Parent Process.
+
+After calling fork(), both processes continue executing independently.
+
+The return value of fork() is:
+- 0: The Child Process.
+- Positive value: The Parent Process.
+- Negative value: Process creation failed.
+
+The getpid() function is used to get the Process ID (PID) of the running process.
+
+The program displays the PID of both the Parent Process and the Child Process.
+
+
+2. Exercise 2: Starting Processes in the Background
+
+The & operator is used to run a process in the background allowing the user to continue using the terminal without waiting for the process to finish.
+
+The jobs command is used to list the running background processes.
+
+
+3. Exercise 3: Stopping Processes
+
+The ps command is used to display running processes and identify their Process IDs (PIDs).
+
+The grep command is used to search for a specific process such as sleep.
+
+The kill command is used to stop a process by specifying its PID.
+
+The ps command can be used again to verify that the process is no longer running.
+
+4. Exercise 4: Pausing and Resuming a Process
+
+The kill -STOP command is used to pause a running process temporarily.
+
+The kill -CONT command is used to resume a paused process and allow it to continue executing.
+
+These commands help control the execution of processes without terminating them.
+
+
+5. Exercise 5: Role of the Linker
+
+The Linker combines multiple object files and resolves references between them to create a single executable program.
+
+In this exercise file1.c contains the hello() function while file2.c contains the main() function that calls hello().
+
+The linker connects both files to produce one executable program.
+
+
+6. Exercise 6: Role of the Loader
+
+The Loader is responsible for loading a program into memory and preparing it for execution.
+
+In this exercise the ldd command is used to display the shared libraries required by the program.
+
+These libraries are dynamically loaded when the program runs.
+
+
+7. What is the job of the Linker?
+The Linker is a program that combines multiple object files and libraries resolves references between them and produces a single executable file
+
+8. What is the job of the Loader?
+The Loader is a system component responsible for loading an executable program into memory and preparing it for execution.
